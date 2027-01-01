@@ -1,5 +1,0 @@
-for i in ALMA IAU260 Japan2004 Papers Spiral Teaching ethos1 fonts images jADSAnywhere ls2013 Fg1 Research AstroTomo Astronet
-do
-sed -i '' 's/2013-2026/2013-2027/' $i/*/*html
-done
-
